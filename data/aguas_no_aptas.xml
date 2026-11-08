@@ -5,8 +5,22 @@
     <link>https://xlopvaz.github.io/watercheck/</link>
     <description>Redes de distribución de auga de Galicia cuxa última análise publicada no SINAC saíu non apta hai menos de 30 días. Datos do SINAC (Ministerio de Sanidade). Non é un servizo oficial.</description>
     <language>gl</language>
-    <lastBuildDate>Sun, 01 Nov 2026 06:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 08 Nov 2026 06:00:00 +0000</lastBuildDate>
     <atom:link href="https://xlopvaz.github.io/watercheck/data/aguas_no_aptas.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Xove (Lugo): auga non apta por Trihalometanos (THM)</title>
+      <link>https://xlopvaz.github.io/watercheck/?m=27025</link>
+      <description>Rede: Rede-Xove. Análise do 20/10/2026, cualificada como auga non apta. Punto de mostraxe: PM-Red-Grifo Aseo Concello-Xove. Causa: Trihalometanos (THM). Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
+      <guid isPermaLink="false">watercheck-27025-7044-2026-10-20</guid>
+      <pubDate>Tue, 20 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Riotorto (Lugo): auga non apta por Clorato, Clostridium perfringens (incluidas las esporas)</title>
+      <link>https://xlopvaz.github.io/watercheck/?m=27054</link>
+      <description>Rede: Rede As Rodrigas - ZA As Rodrigas-Riotorto. Análise do 20/10/2026, cualificada como auga non apta. Punto de mostraxe: Casa do Concello. Causa: Clorato, Clostridium perfringens (incluidas las esporas). Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
+      <guid isPermaLink="false">watercheck-27054-20958-2026-10-20</guid>
+      <pubDate>Tue, 20 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Mezquita (A) (Ourense): auga non apta por Arsénico</title>
       <link>https://xlopvaz.github.io/watercheck/?m=32048</link>
@@ -15,11 +29,32 @@
       <pubDate>Tue, 20 Oct 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Aranga (A Coruña): auga non apta por Bromodiclorometano, Trihalometanos (THM)</title>
+      <link>https://xlopvaz.github.io/watercheck/?m=15003</link>
+      <description>Rede: Red de Distribucion Muniferral- ZA Muniferral-Aranga. Análise do 19/10/2026, cualificada como auga non apta. Punto de mostraxe: PM-Centro de Salud Muniferral. Causa: Bromodiclorometano, Trihalometanos (THM). Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
+      <guid isPermaLink="false">watercheck-15003-9737-2026-10-19</guid>
+      <pubDate>Mon, 19 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Curtis (A Coruña): auga non apta por Bacterias coliformes</title>
+      <link>https://xlopvaz.github.io/watercheck/?m=15032</link>
+      <description>Rede: Pol. Ind. Teixeiro Red (ZA Curtis). Análise do 19/10/2026, cualificada como auga non apta. Punto de mostraxe: Pol. Ind. Teixeiro RD. Causa: Bacterias coliformes. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
+      <guid isPermaLink="false">watercheck-15032-9134-2026-10-19</guid>
+      <pubDate>Mon, 19 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Beariz (Ourense): auga non apta por Enterococo, Escherichia coli</title>
       <link>https://xlopvaz.github.io/watercheck/?m=32011</link>
       <description>Rede: Red Beariz. Análise do 15/10/2026, cualificada como auga non apta. Punto de mostraxe: Concello. Causa: Enterococo, Escherichia coli. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
       <guid isPermaLink="false">watercheck-32011-6264-2026-10-15</guid>
       <pubDate>Thu, 15 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Frades (A Coruña): auga non apta por Trihalometanos (THM)</title>
+      <link>https://xlopvaz.github.io/watercheck/?m=15038</link>
+      <description>Rede: Red de Distribucion Frades-ZA Frades. Análise do 14/10/2026, cualificada como auga non apta. Punto de mostraxe: Frades RD Pontecarreira. Causa: Trihalometanos (THM). Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
+      <guid isPermaLink="false">watercheck-15038-300-2026-10-14</guid>
+      <pubDate>Wed, 14 Oct 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Laracha (A) (A Coruña): auga non apta por Trihalometanos (THM)</title>
@@ -36,39 +71,18 @@
       <pubDate>Tue, 13 Oct 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Ponteceso (A Coruña): auga non apta por Trihalometanos (THM)</title>
+      <link>https://xlopvaz.github.io/watercheck/?m=15068</link>
+      <description>Rede: Red de Distribución Corme Pueblo - ZA Ponteceso. Análise do 13/10/2026, cualificada como auga non apta. Punto de mostraxe: Ponteceso Corme RD. Causa: Trihalometanos (THM). Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
+      <guid isPermaLink="false">watercheck-15068-325-2026-10-13</guid>
+      <pubDate>Tue, 13 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Xunqueira de Espadanedo (Ourense): auga non apta por Arsénico</title>
       <link>https://xlopvaz.github.io/watercheck/?m=32037</link>
       <description>Rede: Red Abastecimiento ZA Xunqueira - Xunqueira de Espadañedo. Análise do 13/10/2026, cualificada como auga non apta. Punto de mostraxe: CEIP Vazquez Portomeñe. Causa: Arsénico. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
       <guid isPermaLink="false">watercheck-32037-7474-2026-10-13</guid>
       <pubDate>Tue, 13 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sarreaus (Ourense): auga non apta por Enterococo</title>
-      <link>https://xlopvaz.github.io/watercheck/?m=32078</link>
-      <description>Rede: Red Abastecimiento ZA Cortegada - Sarreaus. Análise do 08/10/2026, cualificada como auga non apta. Punto de mostraxe: Rede Cortegada: Fonte. Causa: Enterococo. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
-      <guid isPermaLink="false">watercheck-32078-7771-2026-10-08</guid>
-      <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bola (A) (Ourense): auga non apta por Trihalometanos (THM)</title>
-      <link>https://xlopvaz.github.io/watercheck/?m=32014</link>
-      <description>Rede: Red A Bola-ZA A Bola. Análise do 07/10/2026, cualificada como auga non apta. Punto de mostraxe: Igrexa Soutomel. Causa: Trihalometanos (THM). Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
-      <guid isPermaLink="false">watercheck-32014-10556-2026-10-07</guid>
-      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Santa Comba (A Coruña): auga non apta por AHAs</title>
-      <link>https://xlopvaz.github.io/watercheck/?m=15077</link>
-      <description>Rede: Red Santa Comba. Análise do 05/10/2026, cualificada como auga non apta. Punto de mostraxe: Pm_rua Alfonso Molina. Causa: AHAs. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
-      <guid isPermaLink="false">watercheck-15077-2439-2026-10-05</guid>
-      <pubDate>Mon, 05 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Silleda (Pontevedra): auga non apta por Enterococo</title>
-      <link>https://xlopvaz.github.io/watercheck/?m=36052</link>
-      <description>Rede: Silleda Red. Análise do 02/10/2026, cualificada como auga non apta. Punto de mostraxe: Silleda RD. Causa: Enterococo. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
-      <guid isPermaLink="false">watercheck-36052-354-2026-10-02</guid>
-      <pubDate>Fri, 02 Oct 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
