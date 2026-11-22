@@ -5,7 +5,7 @@
     <link>https://xlopvaz.github.io/watercheck/</link>
     <description>Redes de distribución de auga de Galicia cuxa última análise publicada no SINAC saíu non apta hai menos de 30 días. Datos do SINAC (Ministerio de Sanidade). Non é un servizo oficial.</description>
     <language>gl</language>
-    <lastBuildDate>Sun, 15 Nov 2026 06:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 22 Nov 2026 06:00:00 +0000</lastBuildDate>
     <atom:link href="https://xlopvaz.github.io/watercheck/data/aguas_no_aptas.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Guitiriz (Lugo): auga non apta por Aluminio, Hierro</title>
@@ -13,6 +13,20 @@
       <description>Rede: Red de Distribucion Guitiriz-ZA Guitiriz. Análise do 02/11/2026, cualificada como auga non apta. Punto de mostraxe: Red. Baños Ayuntamiento Guitiriz. Causa: Aluminio, Hierro. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
       <guid isPermaLink="false">watercheck-27022-5856-2026-11-02</guid>
       <pubDate>Mon, 02 Nov 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Monterrei (Ourense): auga non apta por Fluoruro</title>
+      <link>https://xlopvaz.github.io/watercheck/?m=32050</link>
+      <description>Rede: Red Abastecimiento ZA San Cristobal - Monterrei. Análise do 29/10/2026, cualificada como auga non apta. Punto de mostraxe: Billa Exterior Igrexa. Causa: Fluoruro. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
+      <guid isPermaLink="false">watercheck-32050-7503-2026-10-29</guid>
+      <pubDate>Thu, 29 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Monterrei (Ourense): auga non apta por Fluoruro</title>
+      <link>https://xlopvaz.github.io/watercheck/?m=32050</link>
+      <description>Rede: Red Abastecimiento ZA Villaza - Monterrei. Análise do 29/10/2026, cualificada como auga non apta. Punto de mostraxe: Billa Parque Infantil. Causa: Fluoruro. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
+      <guid isPermaLink="false">watercheck-32050-7504-2026-10-29</guid>
+      <pubDate>Thu, 29 Oct 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Mañón (A Coruña): auga non apta por Trihalometanos (THM)</title>
@@ -34,48 +48,6 @@
       <description>Rede: Red Abastecimiento ZA San Miguel - Padrenda. Análise do 26/10/2026, cualificada como auga non apta. Punto de mostraxe: Billa Iglesia Pontebarxas. Causa: AHAs. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
       <guid isPermaLink="false">watercheck-32056-7467-2026-10-26</guid>
       <pubDate>Mon, 26 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Baña (A) (A Coruña): auga non apta por Clorato</title>
-      <link>https://xlopvaz.github.io/watercheck/?m=15007</link>
-      <description>Rede: Baña (A) Red. Análise do 20/10/2026, cualificada como auga non apta. Punto de mostraxe: Baña (A) RD Campo de Futbol. Causa: Clorato. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
-      <guid isPermaLink="false">watercheck-15007-286-2026-10-20</guid>
-      <pubDate>Tue, 20 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Xove (Lugo): auga non apta por Trihalometanos (THM)</title>
-      <link>https://xlopvaz.github.io/watercheck/?m=27025</link>
-      <description>Rede: Rede-Xove. Análise do 20/10/2026, cualificada como auga non apta. Punto de mostraxe: PM-Red-Grifo Aseo Concello-Xove. Causa: Trihalometanos (THM). Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
-      <guid isPermaLink="false">watercheck-27025-7044-2026-10-20</guid>
-      <pubDate>Tue, 20 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Riotorto (Lugo): auga non apta por Clorato, Clostridium perfringens (incluidas las esporas)</title>
-      <link>https://xlopvaz.github.io/watercheck/?m=27054</link>
-      <description>Rede: Rede As Rodrigas - ZA As Rodrigas-Riotorto. Análise do 20/10/2026, cualificada como auga non apta. Punto de mostraxe: Casa do Concello. Causa: Clorato, Clostridium perfringens (incluidas las esporas). Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
-      <guid isPermaLink="false">watercheck-27054-20958-2026-10-20</guid>
-      <pubDate>Tue, 20 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mezquita (A) (Ourense): auga non apta por Arsénico</title>
-      <link>https://xlopvaz.github.io/watercheck/?m=32048</link>
-      <description>Rede: Red de Abastecimiento ZA Manzalvós - A Mezquita. Análise do 20/10/2026, cualificada como auga non apta. Punto de mostraxe: PM Cementerio. Causa: Arsénico. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
-      <guid isPermaLink="false">watercheck-32048-7416-2026-10-20</guid>
-      <pubDate>Tue, 20 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Aranga (A Coruña): auga non apta por Bromodiclorometano, Trihalometanos (THM)</title>
-      <link>https://xlopvaz.github.io/watercheck/?m=15003</link>
-      <description>Rede: Red de Distribucion Muniferral- ZA Muniferral-Aranga. Análise do 19/10/2026, cualificada como auga non apta. Punto de mostraxe: PM-Centro de Salud Muniferral. Causa: Bromodiclorometano, Trihalometanos (THM). Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
-      <guid isPermaLink="false">watercheck-15003-9737-2026-10-19</guid>
-      <pubDate>Mon, 19 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Curtis (A Coruña): auga non apta por Bacterias coliformes</title>
-      <link>https://xlopvaz.github.io/watercheck/?m=15032</link>
-      <description>Rede: Pol. Ind. Teixeiro Red (ZA Curtis). Análise do 19/10/2026, cualificada como auga non apta. Punto de mostraxe: Pol. Ind. Teixeiro RD. Causa: Bacterias coliformes. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
-      <guid isPermaLink="false">watercheck-15032-9134-2026-10-19</guid>
-      <pubDate>Mon, 19 Oct 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
