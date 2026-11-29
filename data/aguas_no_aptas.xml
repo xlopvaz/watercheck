@@ -5,49 +5,28 @@
     <link>https://xlopvaz.github.io/watercheck/</link>
     <description>Redes de distribución de auga de Galicia cuxa última análise publicada no SINAC saíu non apta hai menos de 30 días. Datos do SINAC (Ministerio de Sanidade). Non é un servizo oficial.</description>
     <language>gl</language>
-    <lastBuildDate>Sun, 22 Nov 2026 06:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:00:00 +0000</lastBuildDate>
     <atom:link href="https://xlopvaz.github.io/watercheck/data/aguas_no_aptas.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Guitiriz (Lugo): auga non apta por Aluminio, Hierro</title>
-      <link>https://xlopvaz.github.io/watercheck/?m=27022</link>
-      <description>Rede: Red de Distribucion Guitiriz-ZA Guitiriz. Análise do 02/11/2026, cualificada como auga non apta. Punto de mostraxe: Red. Baños Ayuntamiento Guitiriz. Causa: Aluminio, Hierro. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
-      <guid isPermaLink="false">watercheck-27022-5856-2026-11-02</guid>
-      <pubDate>Mon, 02 Nov 2026 12:00:00 +0000</pubDate>
+      <title>Amoeiro (Ourense): auga non apta por Turbidez</title>
+      <link>https://xlopvaz.github.io/watercheck/?m=32002</link>
+      <description>Rede: Red Miño- ZA Miño-Amoeiro. Análise do 19/11/2026, cualificada como auga non apta. Punto de mostraxe: Rede Miño Cementerio. Causa: Turbidez. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
+      <guid isPermaLink="false">watercheck-32002-23150-2026-11-19</guid>
+      <pubDate>Thu, 19 Nov 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Monterrei (Ourense): auga non apta por Fluoruro</title>
-      <link>https://xlopvaz.github.io/watercheck/?m=32050</link>
-      <description>Rede: Red Abastecimiento ZA San Cristobal - Monterrei. Análise do 29/10/2026, cualificada como auga non apta. Punto de mostraxe: Billa Exterior Igrexa. Causa: Fluoruro. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
-      <guid isPermaLink="false">watercheck-32050-7503-2026-10-29</guid>
-      <pubDate>Thu, 29 Oct 2026 12:00:00 +0000</pubDate>
+      <title>Parada de Sil (Ourense): auga non apta por Clorato</title>
+      <link>https://xlopvaz.github.io/watercheck/?m=32057</link>
+      <description>Rede: Red Abastecimiento ZA Sacardebois - Parada de Sil. Análise do 09/11/2026, cualificada como auga non apta. Punto de mostraxe: Fonte O Val. Causa: Clorato. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
+      <guid isPermaLink="false">watercheck-32057-7548-2026-11-09</guid>
+      <pubDate>Mon, 09 Nov 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Monterrei (Ourense): auga non apta por Fluoruro</title>
-      <link>https://xlopvaz.github.io/watercheck/?m=32050</link>
-      <description>Rede: Red Abastecimiento ZA Villaza - Monterrei. Análise do 29/10/2026, cualificada como auga non apta. Punto de mostraxe: Billa Parque Infantil. Causa: Fluoruro. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
-      <guid isPermaLink="false">watercheck-32050-7504-2026-10-29</guid>
-      <pubDate>Thu, 29 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mañón (A Coruña): auga non apta por Trihalometanos (THM)</title>
-      <link>https://xlopvaz.github.io/watercheck/?m=15044</link>
-      <description>Rede: Red Barqueiro-ZA Barqueiro-Mañon. Análise do 26/10/2026, cualificada como auga non apta. Punto de mostraxe: Red-Barqueiro-Mañon. Causa: Trihalometanos (THM). Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
-      <guid isPermaLink="false">watercheck-15044-8000-2026-10-26</guid>
-      <pubDate>Mon, 26 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Xunqueira de Espadanedo (Ourense): auga non apta por Clorato</title>
-      <link>https://xlopvaz.github.io/watercheck/?m=32037</link>
-      <description>Rede: Red Abastecimiento ZA Niñodaguia de Abajo-X.Espadañedo. Análise do 26/10/2026, cualificada como auga non apta. Punto de mostraxe: Villa Fonte Fronte A Casa Jose Maria. Causa: Clorato. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
-      <guid isPermaLink="false">watercheck-32037-7476-2026-10-26</guid>
-      <pubDate>Mon, 26 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Padrenda (Ourense): auga non apta por AHAs</title>
-      <link>https://xlopvaz.github.io/watercheck/?m=32056</link>
-      <description>Rede: Red Abastecimiento ZA San Miguel - Padrenda. Análise do 26/10/2026, cualificada como auga non apta. Punto de mostraxe: Billa Iglesia Pontebarxas. Causa: AHAs. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
-      <guid isPermaLink="false">watercheck-32056-7467-2026-10-26</guid>
-      <pubDate>Mon, 26 Oct 2026 12:00:00 +0000</pubDate>
+      <title>Melón (Ourense): auga non apta por Clorato, Escherichia coli</title>
+      <link>https://xlopvaz.github.io/watercheck/?m=32046</link>
+      <description>Rede: Red Abastecimiento ZA Quines - Melón. Análise do 06/11/2026, cualificada como auga non apta. Punto de mostraxe: Ceminterio. Causa: Clorato, Escherichia coli. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
+      <guid isPermaLink="false">watercheck-32046-7751-2026-11-06</guid>
+      <pubDate>Fri, 06 Nov 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
