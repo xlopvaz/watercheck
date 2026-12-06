@@ -5,7 +5,7 @@
     <link>https://xlopvaz.github.io/watercheck/</link>
     <description>Redes de distribución de auga de Galicia cuxa última análise publicada no SINAC saíu non apta hai menos de 30 días. Datos do SINAC (Ministerio de Sanidade). Non é un servizo oficial.</description>
     <language>gl</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:00:00 +0000</lastBuildDate>
     <atom:link href="https://xlopvaz.github.io/watercheck/data/aguas_no_aptas.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Amoeiro (Ourense): auga non apta por Turbidez</title>
@@ -13,6 +13,34 @@
       <description>Rede: Red Miño- ZA Miño-Amoeiro. Análise do 19/11/2026, cualificada como auga non apta. Punto de mostraxe: Rede Miño Cementerio. Causa: Turbidez. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
       <guid isPermaLink="false">watercheck-32002-23150-2026-11-19</guid>
       <pubDate>Thu, 19 Nov 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Castrelo de Miño (Ourense): auga non apta por Clostridium perfringens (incluidas las esporas), Enterococo, Turbidez</title>
+      <link>https://xlopvaz.github.io/watercheck/?m=32022</link>
+      <description>Rede: Castrelo de Miño - Barral Red. Análise do 18/11/2026, cualificada como auga non apta. Punto de mostraxe: Igrexa Barral. Causa: Clostridium perfringens (incluidas las esporas), Enterococo, Turbidez. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
+      <guid isPermaLink="false">watercheck-32022-3394-2026-11-18</guid>
+      <pubDate>Wed, 18 Nov 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Salceda de Caselas (Pontevedra): auga non apta por Bacterias coliformes</title>
+      <link>https://xlopvaz.github.io/watercheck/?m=36049</link>
+      <description>Rede: Red Eiras-Salceda-ZA Eiras Consorcio Louro. Análise do 17/11/2026, cualificada como auga non apta. Punto de mostraxe: PM-Eiras Salceda- Altamira. Causa: Bacterias coliformes. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
+      <guid isPermaLink="false">watercheck-36049-14737-2026-11-17</guid>
+      <pubDate>Tue, 17 Nov 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Boiro (A Coruña): auga non apta por AHAs</title>
+      <link>https://xlopvaz.github.io/watercheck/?m=15011</link>
+      <description>Rede: Red Couto Trebonzos-Boiro. Análise do 16/11/2026, cualificada como auga non apta. Punto de mostraxe: PM Rúa San Roque/ Red Couto Trebonzos- Boiro. Causa: AHAs. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
+      <guid isPermaLink="false">watercheck-15011-9702-2026-11-16</guid>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Vilamartín de Valdeorras (Ourense): auga non apta por Clostridium perfringens (incluidas las esporas), Turbidez</title>
+      <link>https://xlopvaz.github.io/watercheck/?m=32088</link>
+      <description>Rede: Rede Valencia do Sil - ZA Valencia do Sil - Vilamartin de Valdeorras. Análise do 16/11/2026, cualificada como auga non apta. Punto de mostraxe: Lavadoiro. Causa: Clostridium perfringens (incluidas las esporas), Turbidez. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
+      <guid isPermaLink="false">watercheck-32088-22155-2026-11-16</guid>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Parada de Sil (Ourense): auga non apta por Clorato</title>
