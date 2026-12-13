@@ -5,8 +5,29 @@
     <link>https://xlopvaz.github.io/watercheck/</link>
     <description>Redes de distribución de auga de Galicia cuxa última análise publicada no SINAC saíu non apta hai menos de 30 días. Datos do SINAC (Ministerio de Sanidade). Non é un servizo oficial.</description>
     <language>gl</language>
-    <lastBuildDate>Sun, 06 Dec 2026 06:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:00:00 +0000</lastBuildDate>
     <atom:link href="https://xlopvaz.github.io/watercheck/data/aguas_no_aptas.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Melide (A Coruña): auga non apta por Trihalometanos (THM)</title>
+      <link>https://xlopvaz.github.io/watercheck/?m=15046</link>
+      <description>Rede: Melide Red. Análise do 24/11/2026, cualificada como auga non apta. Punto de mostraxe: Melide RD Polígono Industrial. Causa: Trihalometanos (THM). Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
+      <guid isPermaLink="false">watercheck-15046-313-2026-11-24</guid>
+      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fornelos de Montes (Pontevedra): auga non apta por Clorato</title>
+      <link>https://xlopvaz.github.io/watercheck/?m=36019</link>
+      <description>Rede: Red Estacas-ZA Estacas-Fornelos de Montes. Análise do 24/11/2026, cualificada como auga non apta. Punto de mostraxe: PM-Casa Chalan- Red Estacas-ZA Estacas-Fornelos de Montes. Causa: Clorato. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
+      <guid isPermaLink="false">watercheck-36019-20293-2026-11-24</guid>
+      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>San Cibrao das Viñas (Ourense): auga non apta por Aluminio</title>
+      <link>https://xlopvaz.github.io/watercheck/?m=32075</link>
+      <description>Rede: Red Valiñas - ZA San Cibrao das Viñas. Análise do 23/11/2026, cualificada como auga non apta. Punto de mostraxe: Valiñas RD - ZA San Cibrao das Viñas. Causa: Aluminio. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
+      <guid isPermaLink="false">watercheck-32075-22899-2026-11-23</guid>
+      <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Amoeiro (Ourense): auga non apta por Turbidez</title>
       <link>https://xlopvaz.github.io/watercheck/?m=32002</link>
@@ -36,6 +57,13 @@
       <pubDate>Mon, 16 Nov 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Sarria (Lugo): auga non apta por Clorato, Trihalometanos (THM), AHAs</title>
+      <link>https://xlopvaz.github.io/watercheck/?m=27057</link>
+      <description>Rede: Red Oural - ZA Sarria. Análise do 16/11/2026, cualificada como auga non apta. Punto de mostraxe: Oural RD - Gasolinera. Causa: Clorato, Trihalometanos (THM), AHAs. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
+      <guid isPermaLink="false">watercheck-27057-12152-2026-11-16</guid>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Vilamartín de Valdeorras (Ourense): auga non apta por Clostridium perfringens (incluidas las esporas), Turbidez</title>
       <link>https://xlopvaz.github.io/watercheck/?m=32088</link>
       <description>Rede: Rede Valencia do Sil - ZA Valencia do Sil - Vilamartin de Valdeorras. Análise do 16/11/2026, cualificada como auga non apta. Punto de mostraxe: Lavadoiro. Causa: Clostridium perfringens (incluidas las esporas), Turbidez. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
@@ -43,18 +71,11 @@
       <pubDate>Mon, 16 Nov 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Parada de Sil (Ourense): auga non apta por Clorato</title>
-      <link>https://xlopvaz.github.io/watercheck/?m=32057</link>
-      <description>Rede: Red Abastecimiento ZA Sacardebois - Parada de Sil. Análise do 09/11/2026, cualificada como auga non apta. Punto de mostraxe: Fonte O Val. Causa: Clorato. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
-      <guid isPermaLink="false">watercheck-32057-7548-2026-11-09</guid>
-      <pubDate>Mon, 09 Nov 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Melón (Ourense): auga non apta por Clorato, Escherichia coli</title>
-      <link>https://xlopvaz.github.io/watercheck/?m=32046</link>
-      <description>Rede: Red Abastecimiento ZA Quines - Melón. Análise do 06/11/2026, cualificada como auga non apta. Punto de mostraxe: Ceminterio. Causa: Clorato, Escherichia coli. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
-      <guid isPermaLink="false">watercheck-32046-7751-2026-11-06</guid>
-      <pubDate>Fri, 06 Nov 2026 12:00:00 +0000</pubDate>
+      <title>Rodeiro (Pontevedra): auga non apta por Escherichia coli</title>
+      <link>https://xlopvaz.github.io/watercheck/?m=36047</link>
+      <description>Rede: Rodeiro Red. Análise do 16/11/2026, cualificada como auga non apta. Punto de mostraxe: Rodeiro RD. Causa: Escherichia coli. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
+      <guid isPermaLink="false">watercheck-36047-6245-2026-11-16</guid>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
