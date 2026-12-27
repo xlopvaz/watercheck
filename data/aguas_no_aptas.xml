@@ -5,49 +5,7 @@
     <link>https://xlopvaz.github.io/watercheck/</link>
     <description>Redes de distribución de auga de Galicia cuxa última análise publicada no SINAC saíu non apta hai menos de 30 días. Datos do SINAC (Ministerio de Sanidade). Non é un servizo oficial.</description>
     <language>gl</language>
-    <lastBuildDate>Sun, 20 Dec 2026 06:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:00:00 +0000</lastBuildDate>
     <atom:link href="https://xlopvaz.github.io/watercheck/data/aguas_no_aptas.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Camariñas (A Coruña): auga non apta por AHAs</title>
-      <link>https://xlopvaz.github.io/watercheck/?m=15016</link>
-      <description>Rede: Camelle Red - ZA Camariñas. Análise do 24/11/2026, cualificada como auga non apta. Punto de mostraxe: Camelle RD - Praia. Causa: AHAs. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
-      <guid isPermaLink="false">watercheck-15016-6983-2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Melide (A Coruña): auga non apta por Trihalometanos (THM)</title>
-      <link>https://xlopvaz.github.io/watercheck/?m=15046</link>
-      <description>Rede: Melide Red. Análise do 24/11/2026, cualificada como auga non apta. Punto de mostraxe: Melide RD Polígono Industrial. Causa: Trihalometanos (THM). Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
-      <guid isPermaLink="false">watercheck-15046-313-2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Vimianzo (A Coruña): auga non apta por Trihalometanos (THM)</title>
-      <link>https://xlopvaz.github.io/watercheck/?m=15092</link>
-      <description>Rede: Red Devesa- ZA-Devesa-Vimianzo. Análise do 24/11/2026, cualificada como auga non apta. Punto de mostraxe: PM Rede Pista Polideportiva de Cures - ZA Devesa - Vimianzo. Causa: Trihalometanos (THM). Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
-      <guid isPermaLink="false">watercheck-15092-7898-2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fornelos de Montes (Pontevedra): auga non apta por Clorato</title>
-      <link>https://xlopvaz.github.io/watercheck/?m=36019</link>
-      <description>Rede: Red Estacas-ZA Estacas-Fornelos de Montes. Análise do 24/11/2026, cualificada como auga non apta. Punto de mostraxe: PM-Casa Chalan- Red Estacas-ZA Estacas-Fornelos de Montes. Causa: Clorato. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
-      <guid isPermaLink="false">watercheck-36019-20293-2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Aranga (A Coruña): auga non apta por Trihalometanos (THM), AHAs</title>
-      <link>https://xlopvaz.github.io/watercheck/?m=15003</link>
-      <description>Rede: Red Montesalgueiro - ZA Montesalgueiro-Aranga. Análise do 23/11/2026, cualificada como auga non apta. Punto de mostraxe: Aranga-Montesalgueiro RD. Causa: Trihalometanos (THM), AHAs. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
-      <guid isPermaLink="false">watercheck-15003-8290-2026-11-23</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Petín (Ourense): auga non apta por Clorato, AHAs, Turbidez</title>
-      <link>https://xlopvaz.github.io/watercheck/?m=32060</link>
-      <description>Rede: Red Petin - ZA Petin. Análise do 23/11/2026, cualificada como auga non apta. Punto de mostraxe: Fonte Praza. Causa: Clorato, AHAs, Turbidez. Non sempre implica un risco inmediato; a autoridade sanitaria valora cada caso. Pode estar xa corrixido: pregunta ao teu concello.</description>
-      <guid isPermaLink="false">watercheck-32060-12678-2026-11-23</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
-    </item>
   </channel>
 </rss>
